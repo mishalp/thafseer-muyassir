@@ -1,5 +1,4 @@
 module.exports.juz_30 = {
-  "Al imran": {},
   "سورة النبأ": {
     surahNo: 78,
     name: "سورة النبأ",
